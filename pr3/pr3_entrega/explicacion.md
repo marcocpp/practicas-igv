@@ -4,7 +4,7 @@
 - **Marco Carofiglio Pajares**
 - **José María Valero Palomares**
 
-## Enlace al vídeo: [click aquí](PENDIENTE)
+## Enlace al vídeo: [click aquí](https://github.com/marcocpp/practicas-igv/raw/main/pr3/video_practica3.mp4)
 
 > Comprobar que el enlace permite descargar el vídeo a cualquier docente.
 
